@@ -1,6 +1,5 @@
 
 import { useState } from "react";
-import banoLogo from "./assets/download.jpg";
 
 function Navbar({ darkMode, onToggleTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -8,7 +7,6 @@ function Navbar({ darkMode, onToggleTheme }) {
   return (
     <nav className="navbar">
       <div className="logo">
-        <img src={banoLogo} alt="Bano Qabil logo" />
         <h2>Bano Qabil</h2>
       </div>
 

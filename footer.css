@@ -1,0 +1,4 @@
+.footer { padding: 48px 20px; text-align: center; background: var(--surface); border-top: 1px solid var(--line); line-height: 1.7; }
+.footer a { color: inherit; margin: 0 10px; }
+section[id], footer[id] { scroll-margin-top: 16px; }
+a.hero-register, a.hero-courses { display: inline-block; text-decoration: none; }

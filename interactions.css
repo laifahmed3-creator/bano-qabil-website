@@ -1,0 +1,135 @@
+@keyframes site-enter {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-content {
+  animation: site-enter 0.65s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.hero-images {
+  animation: site-enter 0.65s cubic-bezier(0.2, 0.7, 0.2, 1) 0.12s both;
+}
+
+.impact-heading {
+  animation: site-enter 0.65s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.impact-card > strong,
+.impact-card > span {
+  animation: site-enter 0.65s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.impact-card:nth-child(2) > strong,
+.impact-card:nth-child(2) > span {
+  animation-delay: 0.08s;
+}
+
+.impact-card:nth-child(3) > strong,
+.impact-card:nth-child(3) > span {
+  animation-delay: 0.16s;
+}
+
+.impact-card:nth-child(4) > strong,
+.impact-card:nth-child(4) > span {
+  animation-delay: 0.24s;
+}
+
+.impact-card:nth-child(5) > strong,
+.impact-card:nth-child(5) > span {
+  animation-delay: 0.32s;
+}
+
+.portal-btn:hover,
+.portal-btn:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus-visible,
+.menu-toggle:hover,
+.menu-toggle:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--primary);
+  background: var(--soft);
+}
+
+.hero-content h1:hover {
+  transform: translateX(3px);
+}
+
+.hero-actions a:hover,
+.hero-actions a:focus-visible {
+  transform: translateY(-3px);
+}
+
+.hero-register:hover,
+.hero-register:focus-visible {
+  filter: brightness(0.92);
+}
+
+.hero-courses:hover,
+.hero-courses:focus-visible {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.hero-meta > span:hover {
+  transform: translateY(-3px);
+  border-color: var(--primary);
+}
+
+.impact-label:hover {
+  transform: translateY(-2px);
+  background: rgba(0, 165, 154, 0.2);
+}
+
+.impact-section h2:hover {
+  transform: translateY(-2px);
+}
+
+.impact-card:hover strong {
+  color: #22c5b7;
+}
+
+.impact-card:hover span {
+  color: #fff;
+}
+
+.hero-register:disabled {
+  cursor: not-allowed;
+  opacity: 0.58;
+  filter: grayscale(0.35);
+}
+
+:focus-visible {
+  outline: 3px solid rgba(0, 165, 154, 0.55);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+

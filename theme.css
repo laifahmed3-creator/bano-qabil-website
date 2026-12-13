@@ -1,0 +1,56 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap");
+
+/* THEME 1: CLASSIC GREEN */
+.app.green {
+  color-scheme: light;
+  --bg: #f4faf7;
+  --surface: #ffffff;
+  --text: #16241f;
+  --muted: #5b6b65;
+  --line: #d5e4dd;
+  --primary: #0b8f6b;
+  --on-primary: #ffffff;
+  --soft: #e2f4ec;
+  --band: #16211d;
+  --on-band: #f2f7f5;
+  --band-muted: #aebdb6;
+  --radius: 14px;
+  --hero: linear-gradient(135deg, #e2f4ec, #ffffff 60%);
+  --hero-fade: #ffffff;
+  --hero-fade-soft: rgba(255, 255, 255, 0.92);
+  --hero-image-filter: none;
+}
+
+/* THEME 5: MIDNIGHT DARK */
+.app.dark {
+  color-scheme: dark;
+  --bg: #0d1514;
+  --surface: #15211f;
+  --text: #e8f1ef;
+  --muted: #9db0ab;
+  --line: #26363a;
+  --primary: #2dd4a7;
+  --on-primary: #06231c;
+  --soft: #173a33;
+  --band: #091110;
+  --on-band: #e8f1ef;
+  --band-muted: #8ea39d;
+  --radius: 12px;
+  --hero: linear-gradient(135deg, #173a33, #0d1514 65%);
+  --hero-fade: #0d1514;
+  --hero-fade-soft: rgba(13, 21, 20, 0.92);
+  --hero-image-filter: brightness(0.82);
+}
+
+.app {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+

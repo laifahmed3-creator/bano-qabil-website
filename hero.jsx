@@ -1,8 +1,75 @@
 
-import banoLogo from "./assets/download.jpg";
-import alkhidmatLogo from "./assets/download.png";
-import heroImage from "./assets/person_cropped.png";
+import { useEffect, useRef, useState } from "react";
+import heroImage from "./assets/7d040b5c-6edc-4965-b409-bd80f62fe586.png";
 import { NEXT_INTAKE_AT, useCountdown } from "./script";
+
+const impactStats = [
+  { value: 75000, suffix: "+", label: "Students Trained" },
+  { value: 50, suffix: "+", label: "Active Facilities" },
+  { value: 6, padDigits: 2, label: "Incubation Centres" },
+  { value: 29, label: "High Tech Courses" },
+  { value: 100000, compactThousands: true, label: "Registered Tech Employee" },
+];
+
+function formatImpactCount(count, { suffix = "", padDigits = 1, compactThousands = false }) {
+  if (compactThousands) return `${Math.floor(count / 1000)}K+`;
+  return `${Math.floor(count).toLocaleString("en-US").padStart(padDigits, "0")}${suffix}`;
+}
+
+function ImpactCounter({ value, suffix, padDigits, compactThousands }) {
+  const counterRef = useRef(null);
+  const [count, setCount] = useState(0);
+  const formatOptions = { suffix, padDigits, compactThousands };
+
+  useEffect(() => {
+    const counter = counterRef.current;
+    if (!counter) return undefined;
+
+    if (
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      || typeof IntersectionObserver === "undefined"
+    ) {
+      setCount(value);
+      return undefined;
+    }
+
+    let animationFrame = 0;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+
+      observer.disconnect();
+      const startTime = performance.now();
+      const duration = 1600;
+
+      const updateCount = (time) => {
+        const progress = Math.min((time - startTime) / duration, 1);
+        const easedProgress = 1 - Math.pow(1 - progress, 3);
+        setCount(Math.floor(value * easedProgress));
+
+        if (progress < 1) {
+          animationFrame = requestAnimationFrame(updateCount);
+        } else {
+          setCount(value);
+        }
+      };
+
+      animationFrame = requestAnimationFrame(updateCount);
+    }, { threshold: 0.35 });
+
+    observer.observe(counter);
+
+    return () => {
+      observer.disconnect();
+      cancelAnimationFrame(animationFrame);
+    };
+  }, [value]);
+
+  return (
+    <strong ref={counterRef} aria-label={formatImpactCount(value, formatOptions)}>
+      {formatImpactCount(count, formatOptions)}
+    </strong>
+  );
+}
 
 function Hero() {
   const countdown = useCountdown(NEXT_INTAKE_AT);
@@ -19,8 +86,8 @@ function Hero() {
       <section className="hero" id="home">
         <div className="hero-content">
           <div className="hero-logos">
-            <img src={banoLogo} alt="Bano Qabil" />
-            <img src={alkhidmatLogo} alt="Alkhidmat" />
+            <span>Bano Qabil</span>
+            <span>Alkhidmat</span>
           </div>
 
           <h1>
@@ -89,26 +156,17 @@ function Hero() {
         </div>
 
         <div className="impact-stats">
-          <article className="impact-card">
-            <strong>75,000+</strong>
-            <span>Students Trained</span>
-          </article>
-          <article className="impact-card">
-            <strong>50+</strong>
-            <span>Active Facilities</span>
-          </article>
-          <article className="impact-card">
-            <strong>06</strong>
-            <span>Incubation Centres</span>
-          </article>
-          <article className="impact-card">
-            <strong>29</strong>
-            <span>High Tech Courses</span>
-          </article>
-          <article className="impact-card">
-            <strong>100K+</strong>
-            <span>Registered Tech Employee</span>
-          </article>
+          {impactStats.map((stat) => (
+            <article className="impact-card" key={stat.label}>
+              <ImpactCounter
+                value={stat.value}
+                suffix={stat.suffix}
+                padDigits={stat.padDigits}
+                compactThousands={stat.compactThousands}
+              />
+              <span>{stat.label}</span>
+            </article>
+          ))}
         </div>
       </section>
     </>
