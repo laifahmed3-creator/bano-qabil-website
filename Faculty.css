@@ -1,0 +1,192 @@
+.faculty-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    sans-serif;
+  color: #1e293b;
+}
+
+.faculty-hero {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.faculty-badge {
+  display: inline-block;
+  background-color: #e6f4ea;
+  color: #137333;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.faculty-hero h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin: 0.25rem 0 0.75rem;
+  color: #0f172a;
+}
+
+.faculty-hero p {
+  max-width: 600px;
+  margin: 0 auto 1rem;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.faculty-count {
+  font-size: 0.95rem;
+  color: #334155;
+}
+
+.faculty-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.dept-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.dept-btn {
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  color: #334155;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dept-btn:hover {
+  border-color: #0b6b3a;
+  color: #0b6b3a;
+}
+
+.dept-btn.active {
+  background-color: #0b6b3a;
+  border-color: #0b6b3a;
+  color: #ffffff;
+}
+
+.faculty-search {
+  padding: 0.55rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  min-width: 240px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.faculty-search:focus {
+  border-color: #0b6b3a;
+}
+
+.faculty-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.faculty-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.faculty-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+}
+
+.faculty-card.is-head {
+  border-top: 4px solid #0b6b3a;
+}
+
+.faculty-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.faculty-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0b6b3a, #16a34a);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.faculty-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+  color: #0f172a;
+}
+
+.faculty-role {
+  font-size: 0.85rem;
+  color: #0b6b3a;
+  font-weight: 600;
+}
+
+.faculty-dept-tag {
+  align-self: flex-start;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #475569;
+  background-color: #f1f5f9;
+  padding: 0.25rem 0.65rem;
+  border-radius: 6px;
+}
+
+.faculty-bio {
+  font-size: 0.9rem;
+  color: #475569;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.faculty-empty {
+  text-align: center;
+  color: #64748b;
+  margin-top: 2rem;
+  font-size: 1rem;
+}
+
+@media (max-width: 640px) {
+  .faculty-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .faculty-search {
+    width: 100%;
+  }
+}

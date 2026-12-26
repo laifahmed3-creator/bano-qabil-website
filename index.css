@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap");
+
+:root,
+[data-theme="light"] {
+  --bg: #ffffff;
+  --bg-soft: #e6f4f2;
+  --bg-alt: #d5edea;
+  --surface: #ffffff;
+  --text: #111827;
+  --text-muted: #374151;
+  --accent: #00897b;
+  --accent-dark: #00695c;
+  --accent-soft: rgba(0, 137, 123, 0.14);
+  --border: #b2dfdb;
+  --shadow: 0 6px 20px rgba(0, 77, 64, 0.08);
+  --cta-bg: #d5edea;
+  --cta-text: #111827;
+  --cta-muted: #1f2937;
+  --cta-btn-bg: #00897b;
+  --cta-btn-text: #ffffff;
+
+  /* Compatibility aliases for Navbar / Home stylesheets */
+  --bg-surface: var(--surface);
+  --bg-subtle: var(--bg-soft);
+  --bg-hover: var(--bg-alt);
+  --text-primary: var(--text);
+  --text-secondary: var(--text-muted);
+  --border-color: var(--border);
+  --accent-hover: var(--accent-dark);
+  --header-shadow: var(--shadow);
+}
+
+[data-theme="dark"] {
+  --bg: #071e1b;
+  --bg-soft: #0d332f;
+  --bg-alt: #0a2926;
+  --surface: #11403b;
+  --text: #f9fafb;
+  --text-muted: #d1fae5;
+  --accent: #2dd4bf;
+  --accent-dark: #14b8a6;
+  --accent-soft: rgba(45, 212, 191, 0.16);
+  --border: #1e5c55;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --cta-bg: #0d332f;
+  --cta-text: #f9fafb;
+  --cta-muted: #d1fae5;
+  --cta-btn-bg: #2dd4bf;
+  --cta-btn-text: #071e1b;
+
+  --bg-surface: var(--surface);
+  --bg-subtle: var(--bg-soft);
+  --bg-hover: var(--bg-alt);
+  --text-primary: var(--text);
+  --text-secondary: var(--text-muted);
+  --border-color: var(--border);
+  --accent-hover: var(--accent-dark);
+  --header-shadow: var(--shadow);
+}
+
+[data-theme="night"] {
+  --bg: #080705;
+  --bg-soft: #14100b;
+  --bg-alt: #1f1810;
+  --surface: #17120c;
+  --text: #f5e6cf;
+  --text-muted: #cbb38e;
+  --accent: #d97706;
+  --accent-dark: #b45309;
+  --accent-soft: rgba(217, 119, 6, 0.18);
+  --border: #332719;
+  --shadow: 0 8px 26px rgba(0, 0, 0, 0.6);
+  --cta-bg: #14100b;
+  --cta-text: #f5e6cf;
+  --cta-muted: #cbb38e;
+  --cta-btn-bg: #d97706;
+  --cta-btn-text: #080705;
+
+  --bg-surface: var(--surface);
+  --bg-subtle: var(--bg-soft);
+  --bg-hover: var(--bg-alt);
+  --text-primary: var(--text);
+  --text-secondary: var(--text-muted);
+  --border-color: var(--border);
+  --accent-hover: var(--accent-dark);
+  --header-shadow: var(--shadow);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Poppins", system-ui, sans-serif;
+  color: var(--text);
+  line-height: 1.25;
+}

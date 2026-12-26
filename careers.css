@@ -1,0 +1,329 @@
+/* =========================
+   CAREERS PAGE
+========================= */
+.careers-page {
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 70vh;
+}
+
+/* Hero Banner */
+.careers-hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #00897b 0%, #00695c 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 76px 24px;
+}
+
+[data-theme="dark"] .careers-hero {
+  background: linear-gradient(135deg, #0d332f 0%, #071e1b 100%);
+  border-bottom: 1px solid var(--border);
+}
+
+.careers-hero-shape {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  pointer-events: none;
+}
+
+.careers-hero-shape-left {
+  width: 300px;
+  height: 300px;
+  top: -110px;
+  left: -90px;
+}
+
+.careers-hero-shape-right {
+  width: 340px;
+  height: 340px;
+  bottom: -140px;
+  right: -100px;
+}
+
+.careers-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.careers-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.careers-hero h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.careers-hero p {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* Main Content */
+.careers-content {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 48px 20px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* No Open Positions Notice */
+.careers-notice {
+  background-color: var(--surface);
+  border: 1.5px dashed var(--border);
+  border-radius: 14px;
+  padding: 28px 32px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Apply Now Card */
+.careers-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: var(--shadow);
+}
+
+.careers-card-header {
+  margin-bottom: 28px;
+}
+
+.careers-card-header h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.careers-card-header p {
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+/* Form */
+.careers-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.careers-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.careers-field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.careers-field input[type="text"],
+.careers-field input[type="email"],
+.careers-field input[type="tel"] {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  background-color: var(--bg);
+  color: var(--text);
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.careers-field input:focus {
+  border-color: var(--accent);
+}
+
+/* Skills Row & Tags */
+.careers-skill-row {
+  display: flex;
+  gap: 10px;
+}
+
+.careers-skill-row input {
+  flex: 1;
+}
+
+.careers-add-btn {
+  padding: 0 24px;
+  border: 0;
+  border-radius: 10px;
+  background-color: var(--accent);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.careers-add-btn:hover {
+  background-color: var(--accent-dark);
+}
+
+.careers-skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.careers-skill-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.careers-skill-tag button {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* Upload Box */
+.careers-upload-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 36px 20px;
+  border: 2px dashed var(--accent);
+  border-radius: 12px;
+  background-color: var(--bg);
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.careers-upload-box:hover {
+  background-color: var(--accent-soft);
+}
+
+.careers-upload-icon {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.careers-upload-box strong {
+  color: var(--text);
+  font-size: 15px;
+}
+
+.careers-upload-box span {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+/* Submit Button */
+.careers-submit-btn {
+  width: 100%;
+  padding: 15px 24px;
+  border: 0;
+  border-radius: 10px;
+  background-color: var(--accent);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.careers-submit-btn:hover {
+  background-color: var(--accent-dark);
+  transform: translateY(-1px);
+}
+
+/* Feedback States */
+.careers-error {
+  padding: 12px 16px;
+  border-radius: 8px;
+  background-color: #fee2e2;
+  color: #b91c1c;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.careers-success {
+  text-align: center;
+  padding: 24px 12px;
+}
+
+.careers-success h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.careers-success p {
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+/* Back to Home */
+.careers-back-link {
+  align-self: center;
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 8px 14px;
+  transition: color 0.2s ease;
+}
+
+.careers-back-link:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 640px) {
+  .careers-card {
+    padding: 24px 20px;
+  }
+
+  .careers-skill-row {
+    flex-direction: column;
+  }
+
+  .careers-add-btn {
+    padding: 12px 20px;
+  }
+}

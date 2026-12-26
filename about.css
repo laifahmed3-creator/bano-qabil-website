@@ -1,0 +1,256 @@
+/* =========================
+   ABOUT PAGE
+========================= */
+.about-page {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.about-section {
+  padding: 80px max(20px, calc((100% - 1200px) / 2));
+  text-align: center;
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.about-surface-band {
+  background-color: var(--bg-alt);
+}
+
+.about-hero {
+  background-color: var(--bg-soft);
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+}
+
+.about-tag {
+  display: inline-block;
+  padding: 7px 20px;
+  border-radius: 30px;
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.about-hero h1 {
+  font: 700 clamp(36px, 5vw, 60px) "Poppins", sans-serif;
+  color: var(--text);
+  margin: 20px 0;
+}
+
+.about-hero h3 {
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 20px;
+}
+
+.about-hero p {
+  max-width: 800px;
+  margin: 0 auto;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.about-heading {
+  margin-bottom: 52px;
+}
+
+.about-heading h2 {
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 700;
+  margin: 14px 0 10px;
+  color: var(--text);
+}
+
+.about-heading p {
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: 17px;
+  color: var(--text-muted);
+}
+
+/* Mission & Leader Panels */
+.about-panel {
+  max-width: 1150px;
+  margin: 0 auto 48px;
+  padding: 48px;
+  border-radius: 16px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  text-align: left;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.about-panel h2 {
+  color: var(--text);
+}
+
+.about-panel p {
+  margin-top: 16px;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+/* Core Values */
+.about-values-grid {
+  max-width: 1150px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  text-align: left;
+}
+
+.about-value-card {
+  padding: 34px;
+  border-radius: 16px;
+  background-color: var(--surface);
+  border: 1.5px solid var(--border);
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.about-value-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+}
+
+.about-value-icon {
+  font-size: 32px;
+}
+
+.about-value-card h3 {
+  margin: 16px 0;
+  color: var(--text);
+}
+
+.about-value-card p {
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+/* Leaders */
+.about-leaders-list {
+  display: grid;
+  gap: 32px;
+}
+
+.about-leader {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  margin-bottom: 0;
+}
+
+.about-leader:nth-of-type(even) {
+  flex-direction: row-reverse;
+}
+
+.about-leader-img {
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.about-leader-body h3 {
+  color: var(--text);
+}
+
+.about-leader-body h4 {
+  margin: 8px 0 24px;
+  color: var(--accent);
+}
+
+.about-quote {
+  padding-left: 24px;
+  border-left: 4px solid var(--accent);
+}
+
+/* Join Community CTA */
+.about-join {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 48px;
+  border-radius: 16px;
+  background-color: var(--cta-bg);
+  color: var(--cta-text);
+  border: 1px solid var(--border);
+}
+
+.about-join h2 {
+  color: var(--cta-text);
+}
+
+.about-join p {
+  color: var(--cta-muted);
+  margin: 16px auto 32px;
+  max-width: 680px;
+}
+
+.about-join-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.about-btn {
+  display: inline-block;
+  padding: 12px 26px;
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.about-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.about-btn.primary {
+  background-color: var(--cta-btn-bg);
+  border-color: var(--cta-btn-bg);
+  color: var(--cta-btn-text);
+}
+
+.about-btn.ghost {
+  background-color: transparent;
+  color: var(--cta-text);
+  border-color: var(--cta-text);
+}
+
+@media (max-width: 640px) {
+  .about-section {
+    padding: 56px 20px;
+  }
+
+  .about-values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-panel,
+  .about-join {
+    padding: 24px;
+  }
+
+  .about-leader,
+  .about-leader:nth-of-type(even) {
+    flex-direction: column;
+  }
+
+  .about-leader-img {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+}
